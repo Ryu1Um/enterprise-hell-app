@@ -1,0 +1,3 @@
+rootProject.name = "enterprise-hell-app"
+
+include("core-app")
